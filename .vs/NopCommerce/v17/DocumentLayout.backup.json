@@ -1,0 +1,337 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "F:\\MyProj\\src\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\factories\\countrymodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\factories\\countrymodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\factories\\forummodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\factories\\forummodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\factories\\blogmodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\factories\\blogmodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\factories\\menumodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\factories\\menumodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\factories\\imenumodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\factories\\imenumodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\factories\\addressmodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\factories\\addressmodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\gulp\\tasks\\copydependencies.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\gulp\\tasks\\copydependencies.js||{14D17961-FE51-464D-9111-C4AF11D7D99A}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\views\\shared\\_checkoutattributes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\views\\shared\\_checkoutattributes.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\factories\\shoppingcartmodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\factories\\shoppingcartmodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\factories\\sitemapmodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\factories\\sitemapmodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\factories\\catalogmodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\factories\\catalogmodelfactory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CCD7F2C9-6A2C-4CF0-8E89-076B8FC0F144}|Libraries\\Nop.Data\\Nop.Data.csproj|f:\\myproj\\src\\libraries\\nop.data\\migrations\\imigrationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CCD7F2C9-6A2C-4CF0-8E89-076B8FC0F144}|Libraries\\Nop.Data\\Nop.Data.csproj|solutionrelative:libraries\\nop.data\\migrations\\imigrationmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{6BDA8332-939F-45B7-A25E-7A797260AE59}|Libraries\\Nop.Core\\Nop.Core.csproj|f:\\myproj\\src\\libraries\\nop.core\\configuration\\appsettingshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{6BDA8332-939F-45B7-A25E-7A797260AE59}|Libraries\\Nop.Core\\Nop.Core.csproj|solutionrelative:libraries\\nop.core\\configuration\\appsettingshelper.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\areas\\admin\\controllers\\manufacturercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\areas\\admin\\controllers\\manufacturercontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\views\\shared\\components\\homepagecategories\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\views\\shared\\components\\homepagecategories\\default.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\areas\\admin\\controllers\\discountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\areas\\admin\\controllers\\discountcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{210541AD-F659-47DA-8763-16F36C5CD2F4}|Libraries\\Nop.Services\\Nop.Services.csproj|f:\\myproj\\src\\libraries\\nop.services\\installation\\installrequireddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{210541AD-F659-47DA-8763-16F36C5CD2F4}|Libraries\\Nop.Services\\Nop.Services.csproj|solutionrelative:libraries\\nop.services\\installation\\installrequireddata.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|f:\\myproj\\src\\presentation\\nop.web\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{4F1F649C-1020-45BE-A487-F416D9297FF3}|Presentation\\Nop.Web\\Nop.Web.csproj|solutionrelative:presentation\\nop.web\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:11:0:{2456bd12-ecf7-4988-a4a6-67d49173f565}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "ForumModelFactory.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\ForumModelFactory.cs",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\Factories\\ForumModelFactory.cs",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\ForumModelFactory.cs",
+              "RelativeToolTip": "Presentation\\Nop.Web\\Factories\\ForumModelFactory.cs",
+              "ViewState": "AgIAAIQAAAAAAAAAAAAAAKgAAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:26:15.366Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "CountryModelFactory.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\CountryModelFactory.cs",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\Factories\\CountryModelFactory.cs",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\CountryModelFactory.cs",
+              "RelativeToolTip": "Presentation\\Nop.Web\\Factories\\CountryModelFactory.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAAAEQAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:20:06.231Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IMenuModelFactory.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\IMenuModelFactory.cs",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\Factories\\IMenuModelFactory.cs",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\IMenuModelFactory.cs",
+              "RelativeToolTip": "Presentation\\Nop.Web\\Factories\\IMenuModelFactory.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAqwBIAAAAbAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:08:35.445Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "MenuModelFactory.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\MenuModelFactory.cs",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\Factories\\MenuModelFactory.cs",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\MenuModelFactory.cs",
+              "RelativeToolTip": "Presentation\\Nop.Web\\Factories\\MenuModelFactory.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAcwHQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T08:55:45.909Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "BlogModelFactory.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\BlogModelFactory.cs",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\Factories\\BlogModelFactory.cs",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\BlogModelFactory.cs",
+              "RelativeToolTip": "Presentation\\Nop.Web\\Factories\\BlogModelFactory.cs",
+              "ViewState": "AgIAAE0AAAAAAAAAAAAAAHYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:03:59.299Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AddressModelFactory.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\AddressModelFactory.cs",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\Factories\\AddressModelFactory.cs",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\AddressModelFactory.cs",
+              "RelativeToolTip": "Presentation\\Nop.Web\\Factories\\AddressModelFactory.cs",
+              "ViewState": "AgIAABEAAAAAAAAAAAAAAC0AAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T11:02:37.823Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "copyDependencies.js",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\gulp\\tasks\\copyDependencies.js",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\gulp\\tasks\\copyDependencies.js",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\gulp\\tasks\\copyDependencies.js",
+              "RelativeToolTip": "Presentation\\Nop.Web\\gulp\\tasks\\copyDependencies.js",
+              "ViewState": "AgIAAFcAAAAAAAAAAAAAADkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001646|",
+              "WhenOpened": "2025-11-11T10:26:32.479Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "_CheckoutAttributes.cshtml",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Views\\Shared\\_CheckoutAttributes.cshtml",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\Views\\Shared\\_CheckoutAttributes.cshtml",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Views\\Shared\\_CheckoutAttributes.cshtml",
+              "RelativeToolTip": "Presentation\\Nop.Web\\Views\\Shared\\_CheckoutAttributes.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAADwvz4AAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-11T10:25:19.147Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SitemapModelFactory.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\SitemapModelFactory.cs",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\Factories\\SitemapModelFactory.cs",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\SitemapModelFactory.cs",
+              "RelativeToolTip": "Presentation\\Nop.Web\\Factories\\SitemapModelFactory.cs",
+              "ViewState": "AgIAAFMAAAAAAAAAAAAAAEQAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T10:16:53.956Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "ShoppingCartModelFactory.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\ShoppingCartModelFactory.cs",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\Factories\\ShoppingCartModelFactory.cs",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\ShoppingCartModelFactory.cs",
+              "RelativeToolTip": "Presentation\\Nop.Web\\Factories\\ShoppingCartModelFactory.cs",
+              "ViewState": "AgIAANYAAAAAAAAAAAAAAPcAAAAyAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T09:19:58.408Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "IMigrationManager.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Libraries\\Nop.Data\\Migrations\\IMigrationManager.cs",
+              "RelativeDocumentMoniker": "Libraries\\Nop.Data\\Migrations\\IMigrationManager.cs",
+              "ToolTip": "F:\\MyProj\\src\\Libraries\\Nop.Data\\Migrations\\IMigrationManager.cs",
+              "RelativeToolTip": "Libraries\\Nop.Data\\Migrations\\IMigrationManager.cs",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAxwBsAAABFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:52:02.288Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "AppSettingsHelper.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Libraries\\Nop.Core\\Configuration\\AppSettingsHelper.cs",
+              "RelativeDocumentMoniker": "Libraries\\Nop.Core\\Configuration\\AppSettingsHelper.cs",
+              "ToolTip": "F:\\MyProj\\src\\Libraries\\Nop.Core\\Configuration\\AppSettingsHelper.cs",
+              "RelativeToolTip": "Libraries\\Nop.Core\\Configuration\\AppSettingsHelper.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAnwCcAAABQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:50:58.142Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "Program.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Program.cs",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\Program.cs",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Program.cs",
+              "RelativeToolTip": "Presentation\\Nop.Web\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAABEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:50:35.15Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CatalogModelFactory.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\CatalogModelFactory.cs",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\Factories\\CatalogModelFactory.cs",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Factories\\CatalogModelFactory.cs",
+              "RelativeToolTip": "Presentation\\Nop.Web\\Factories\\CatalogModelFactory.cs",
+              "ViewState": "AgIAAAUBAAAAAAAAAAAQwBsBAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T09:13:30.756Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "DiscountController.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Areas\\Admin\\Controllers\\DiscountController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\Areas\\Admin\\Controllers\\DiscountController.cs",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Areas\\Admin\\Controllers\\DiscountController.cs",
+              "RelativeToolTip": "Presentation\\Nop.Web\\Areas\\Admin\\Controllers\\DiscountController.cs",
+              "ViewState": "AgIAAGgCAAAAAAAAAAAAAIwCAACLAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:36:34.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "ManufacturerController.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Areas\\Admin\\Controllers\\ManufacturerController.cs",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\Areas\\Admin\\Controllers\\ManufacturerController.cs",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Areas\\Admin\\Controllers\\ManufacturerController.cs",
+              "RelativeToolTip": "Presentation\\Nop.Web\\Areas\\Admin\\Controllers\\ManufacturerController.cs",
+              "ViewState": "AgIAALUAAAAAAAAAAAAnwMcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T10:29:39.983Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "web.config",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\web.config",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\web.config",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\web.config",
+              "RelativeToolTip": "Presentation\\Nop.Web\\web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAkAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2025-11-08T08:53:37.837Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Default.cshtml",
+              "DocumentMoniker": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Views\\Shared\\Components\\HomepageCategories\\Default.cshtml",
+              "RelativeDocumentMoniker": "Presentation\\Nop.Web\\Views\\Shared\\Components\\HomepageCategories\\Default.cshtml",
+              "ToolTip": "F:\\MyProj\\src\\Presentation\\Nop.Web\\Views\\Shared\\Components\\HomepageCategories\\Default.cshtml",
+              "RelativeToolTip": "Presentation\\Nop.Web\\Views\\Shared\\Components\\HomepageCategories\\Default.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-08T03:28:59.991Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "InstallRequiredData.cs",
+              "DocumentMoniker": "F:\\MyProj\\src\\Libraries\\Nop.Services\\Installation\\InstallRequiredData.cs",
+              "RelativeDocumentMoniker": "Libraries\\Nop.Services\\Installation\\InstallRequiredData.cs",
+              "ToolTip": "F:\\MyProj\\src\\Libraries\\Nop.Services\\Installation\\InstallRequiredData.cs",
+              "RelativeToolTip": "Libraries\\Nop.Services\\Installation\\InstallRequiredData.cs",
+              "ViewState": "AgIAALYIAAAAAAAAAAAmwNoIAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-08T03:00:28.346Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
